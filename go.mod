@@ -1,4 +1,4 @@
-module github.com/chrede88/qubtTemplate
+module github.com/akshaygin/qubt
 
 go 1.26.3
 
